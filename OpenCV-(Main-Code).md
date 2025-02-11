@@ -27,10 +27,19 @@ The bottom left camera is a filtered feed, that shows the user the results of de
 | Snippet | Explanation |
 | --- | --- |
 | OpenCV.js | This is a JavaScript binding for OpenCV, a library used for real-time computer vision. It allows you to use OpenCV functions in your web applications |
-| git diff | Show file differences that haven't been staged |
-| git diff | Show file differences that haven't been staged |
-| git diff | Show file differences that haven't been staged |
-| git diff | Show file differences that haven't been staged |
-| git diff | Show file differences that haven't been staged |
-| git diff | Show file differences that haven't been staged |
+| Mat | This is a basic image container in OpenCV. It includes methods for creating an image, accessing pixel values and more. |
+| VideoCapture | This is a class for video capturing from video files, image sequences, or cameras. |
+| cv.cvtColor | This function is used to convert images from one color space to another. |
+| cv.GaussianBlur | This function is used to blur an image using a Gaussian filter. |
+| cv.HoughCircles | This function is used to detect circles in an image. It uses the Hough Transform method to find circles. |
+| cv.circle | This function is used to draw a circle. |
+| cv.imshow |This function is used to display an image in a specified window. |
+
+# OpenCV Library Info
+OpenCV can't run imported libraries due to an error.
+
+the OpenCV library can be found in the script folders in OpenCV
+
+# Further Resources 
+https://docs.opencv.org/3.4/index.html
 
