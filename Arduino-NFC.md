@@ -8,7 +8,7 @@ Open VS Code
 
 Go to the top left and click *file*. In the dropdown click *open folder* and find the folder *ArduinoNFC* that's located and open app.js
 
-At the top right of VSCode, there are 3 squares that have lines through them. Hover your cursor over the middle and click it.
+At the top left of VSCode, there are 3 dots that have lines through them. Hover your cursor over the middle (terminal) and click it.
 
 In the new terminal at the top bar, check that you're in the terminal section.
 
