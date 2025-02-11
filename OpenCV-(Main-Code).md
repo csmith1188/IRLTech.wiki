@@ -26,6 +26,11 @@ The bottom left camera is a filtered feed, that shows the user the results of de
 # Code Explanation 
 | Snippet | Explanation |
 | --- | --- |
-| git status | List all new or modified files |
+| OpenCV.js | This is a JavaScript binding for OpenCV, a library used for real-time computer vision. It allows you to use OpenCV functions in your web applications |
+| git diff | Show file differences that haven't been staged |
+| git diff | Show file differences that haven't been staged |
+| git diff | Show file differences that haven't been staged |
+| git diff | Show file differences that haven't been staged |
+| git diff | Show file differences that haven't been staged |
 | git diff | Show file differences that haven't been staged |
 
