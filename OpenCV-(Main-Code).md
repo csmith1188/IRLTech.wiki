@@ -23,3 +23,9 @@ The top right camera is a filtered feed, that shows the user exactly what is bei
 
 The bottom left camera is a filtered feed, that shows the user the results of detecting circles without any other filters; It is updated every half second.
 
+# Code Explanation 
+| Snippet | Explanation |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
