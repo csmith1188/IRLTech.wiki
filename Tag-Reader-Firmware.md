@@ -32,3 +32,7 @@ w2/(insert message) to write to the third record
 w3/(insert message) to write to the fourth record
 
 erase to erase the tag
+
+# Records
+
+Record 0 (or the first record) is a link to the Digipog transfer site.
