@@ -1,1 +1,0 @@
-Record 0 (or the first record) is a link to the Digipog transfer site.
